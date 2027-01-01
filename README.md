@@ -48,6 +48,32 @@
 | `treatment-course` | Book a treatment that is given as a course, such as Hair PRP, in one go. |
 | `video-gp` | Arrange a private GP by video for £150. |
 
+## Tools
+
+| Tool | What it does |
+|---|---|
+| `list_cities` | Every city, its hours and currency |
+| `find_care` | GPs, home visits, health checks, IV drips and treatments with their fees |
+| `find_blood_tests` | Blood panels, what each measures and the fee |
+| `find_scans` | MRI, CT, ultrasound, X-ray, DEXA and more |
+| `find_specialists` | Consultants by specialty, condition, name, city or language |
+| `get_times` | When a service or a doctor is free |
+| `check_cover` | Whether an insurer recognises the clinic |
+| `get_service` | One service in full |
+| `hold_time` | Creates a reference and a link to confirm. Takes no personal details |
+| `hold_course` | The same for a treatment given as a course |
+| `book_appointment` | Shows a booking to confirm on The Wellness page |
+| `request_care` | Asks the team to arrange care, after the person agrees |
+| `get_booking` | Where a booking stands |
+| `change_booking` | Asks to move a booking |
+| `cancel_booking` | Cancels a booking, after the person agrees |
+| `search_products` | Products in The Boutique with live prices |
+| `get_product` | One product in full |
+| `get_price` | The London price of one service |
+| `create_basket` | A basket and its checkout link |
+| `get_order` | Where an order is |
+| `reorder` | The same order again |
+
 ## What it connects to
 
 One address, `https://www.thewellnesslondon.com/api/mcp`. It needs no key and no sign in. The plugin runs no code on your computer and has no hooks or scripts.
