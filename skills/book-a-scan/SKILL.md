@@ -6,9 +6,10 @@ description: Find and request a private MRI, CT, ultrasound, X-ray, DEXA, echoca
 # Book a scan
 
 1. Call find_scans with the city and the scan, and the body_part if they named one. "Near me" means the city they are in, so ask if you do not know it.
-2. Give the fee, how long it takes and when the report arrives. Where no fee is shown, say the team quotes it.
-3. Say that if the scan needs a referral, The Wellness arranges it.
-4. Scans are requested. Call request_care with the city, the scan's key and the day. Show the summary, and only when they agree call it again with the confirmation_code.
+2. When the answer has covers, read it beside what the person was told to have, and show the one or two that fit. Never tell someone which scan they need. If they do not know, offer a GP first.
+3. Give the fee, how long it takes and when the report arrives. Where no fee is shown, say the team quotes it.
+4. Say that if the scan needs a referral, The Wellness arranges it.
+5. Scans are requested. Call request_care with the city, the scan's key and the day. Pass time_of_day when the tool takes it. Show the summary, and only when they agree call it again with the confirmation_code.
 
 ## Always
 
