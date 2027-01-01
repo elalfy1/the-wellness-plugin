@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "the-wellness": {
+      "type": "http",
+      "url": "https://www.thewellnesslondon.com/api/mcp"
+    }
+  }
+}

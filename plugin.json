@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "the-wellness",
+  "version": "1.0.0",
+  "description": "Private healthcare in London and 18 more cities. Book a GP by phone, by video, in person or at a home or hotel. Find blood tests, scans, specialists, IV drips and health checks with their fees, and shop The Boutique for supplements. You confirm and pay on The Wellness page.",
+  "author": {
+    "name": "The Wellness",
+    "url": "https://www.thewellnesslondon.com"
+  },
+  "homepage": "https://www.thewellnesslondon.com/agents",
+  "keywords": [
+    "the wellness",
+    "the wellness london",
+    "private gp",
+    "blood test",
+    "mri scan",
+    "specialist",
+    "iv drip",
+    "health check",
+    "supplements"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "The Wellness",
+        "shortDescription": "Book doctors, scans and care",
+        "longDescription": "Private healthcare in London and 18 more cities. Book a GP by phone, by video, in person or at a home or hotel. Find blood tests, scans, specialists, IV drips and health checks with their fees, and shop The Boutique for supplements. You confirm and pay on The Wellness page.",
+        "developerName": "The Wellness",
+        "category": "Healthcare",
+        "websiteURL": "https://www.thewellnesslondon.com",
+        "supportURL": "https://www.thewellnesslondon.com/support",
+        "privacyPolicyURL": "https://www.thewellnesslondon.com/privacy",
+        "termsOfServiceURL": "https://www.thewellnesslondon.com/terms",
+        "defaultPrompt": [
+          "Book a GP video visit tomorrow morning",
+          "Find an MRI scan near me",
+          "Which magnesium is best for sleep"
+        ],
+        "brandColor": "#4A443E",
+        "brandColorDark": "#CFC9C2",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      }
+    }
+  }
+}

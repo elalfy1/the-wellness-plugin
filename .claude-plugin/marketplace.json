@@ -1,0 +1,16 @@
+{
+  "name": "the-wellness",
+  "owner": {
+    "name": "The Wellness"
+  },
+  "metadata": {
+    "description": "Private healthcare in London and 18 more cities. Book a GP by phone, by video, in person or at a home or hotel. Find blood tests, scans, specialists, IV drips and health checks with their fees, and shop The Boutique for supplements. You confirm and pay on The Wellness page."
+  },
+  "plugins": [
+    {
+      "name": "the-wellness",
+      "source": "./",
+      "description": "Book doctors, scans and care. Private healthcare in London and 18 more cities. Book a GP by phone, by video, in person or at a home or hotel. Find blood tests, scans, specialists, IV drips and health checks with their fees, and shop The Boutique for supplements. You confirm and pay on The Wellness page."
+    }
+  ]
+}
