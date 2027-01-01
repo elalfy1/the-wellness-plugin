@@ -6,7 +6,7 @@ description: Arrange a private GP by video for £150. Use when someone wants a v
 # See a GP by video
 
 1. Ask which day suits them, and morning, afternoon or evening, if they have not said. "Tomorrow morning" is enough to go on.
-2. Call find_care with query "GP" and mode video. If it returns a GP by video, use its key with get_times and hold_time.
+2. If find_gp is in your list of tools, call it with mode video and make the call in next. Otherwise call find_care with query "GP" and mode video. If it returns a GP by video, use its key with get_times and hold_time.
 3. If it does not, call request_care with the city, service "video GP" and the date. Pass time_of_day when the tool takes it. Show the person the summary it returns. Only when they agree, call it again with the confirmation_code.
 4. Tell them what the answer says happens next. A video GP is £150.
 

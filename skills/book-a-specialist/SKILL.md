@@ -9,7 +9,8 @@ description: Find a consultant by specialty, condition, name, city or language, 
 2. Show up to three. For each give the specialty, the languages, the fee and the link to check their registration.
 3. Call get_times with the specialist's slug, the city and time_of_day.
 4. When they choose, call hold_time with the service key, the city, the date and the part of the day as time_of_day. If this version of hold_time asks for a time instead, use the first open time get_times gives in the part of the day they chose, and tell the person the page shows it for them to check. Then call book_appointment with the reference and give them the link.
-5. If nobody fits, call request_care with the city and a few words on the kind of specialist, never on symptoms.
+5. If nobody fits and the answer has closest, show those and say what set_aside names, for example the language. Ask before going on with one.
+6. If there is nobody at all, call request_care with the city and a few words on the kind of specialist, never on symptoms.
 
 ## Always
 

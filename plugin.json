@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "the-wellness",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Private healthcare in London and 18 more cities. Book a GP by phone, by video, in person or at a home or hotel. Find blood tests, scans, specialists, IV drips and health checks with their fees, and shop The Boutique for supplements. You confirm and pay on The Wellness page.",
   "author": {
     "name": "The Wellness",

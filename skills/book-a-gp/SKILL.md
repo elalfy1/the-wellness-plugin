@@ -14,7 +14,7 @@ description: Book a private GP with The Wellness by phone, by video, in person, 
 | At a home or hotel in the evening or at the weekend | £595 |
 
 1. Ask how they want to be seen and which city, if they have not said. London is the default.
-2. Call find_care with the city and what they asked for, for example "telephone GP" or "home visit". Use the key it returns. If its fee differs from the table, its fee is right.
+2. If find_gp is in your list of tools, call it with the city, and the mode if they gave one. It returns each way to see a GP with its fee and, in next, the call to make when they choose. Otherwise call find_care with the city and what they asked for, for example "telephone GP" or "home visit". Use the key it returns. If its fee differs from the table, its fee is right.
 3. Call get_times with that key, the day and time_of_day.
 4. When they choose, call hold_time with the service key, the city, the date and the part of the day as time_of_day. If this version of hold_time asks for a time instead, use the first open time get_times gives in the part of the day they chose, and tell the person the page shows it for them to check. Then call book_appointment with the reference and give them the link.
 
